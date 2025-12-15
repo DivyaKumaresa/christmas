@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  overflow: hidden;
+
+  /* Christmas gradient background */
+  background: radial-gradient(circle at center,
+      #1b2b4b 0%,
+      #0d1a2b 40%,
+      #050814 100%);
+}
+
+canvas {
+  display: block;
+}
